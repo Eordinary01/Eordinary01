@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on an Travel based recommendation Full Stack System<br>I'm Looking to collaborate <br>I'm currently learning DSA and improving my Developing Skills<br>I'm Ask me about anything expect, EXPECTATIONS
+I'm currently working on an AttendEase<br>I'm Looking to collaborate <br>I'm currently learning DSA and improving my Developing Skills<br>I'm Ask me about anything expect, EXPECTATIONS
 
 
 ## 🌐 Socials:
